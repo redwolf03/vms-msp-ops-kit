@@ -1,0 +1,19 @@
+request_id,assignment_id,supplier,submitted_date,effective_date,current_bill_rate,proposed_bill_rate,current_pay_rate,proposed_pay_rate,reason,submitted_by
+RCR-201,VND-1001,Beacon Workforce Group,2026-12-23,2027-01-06,85.64,87.50,64.98,65.30,Annual market adjustment,Beacon Workforce Group Account Desk
+RCR-202,VND-1002,Cobalt Staffing Solutions,2026-12-22,2027-01-16,116.66,121.50,87.06,89.34,Scope expansion to lead migration,Cobalt Staffing Solutions Account Desk
+RCR-203,VND-1003,DeltaTech Contractors,2026-12-21,2026-12-30,78.84,81.34,62.62,62.57,Retention COLA adjustment,DeltaTech Contractors Account Desk
+RCR-204,VND-1004,Evergreen Resource Co,2026-12-23,2027-01-17,111.57,138.00,83.51,102.99,Specialized Kubernetes skills premium,Evergreen Resource Co Account Desk
+RCR-205,VND-1005,Apex Talent Partners,2026-12-20,2027-01-09,85.17,88.00,66.70,58.86,Supplier admin fee update,Apex Talent Partners Account Desk
+RCR-206,VND-1006,Beacon Workforce Group,2026-12-18,2026-11-29,105.99,109.49,80.23,81.71,Delayed paperwork from manager,Beacon Workforce Group Account Desk
+RCR-207,VND-1007,Cobalt Staffing Solutions,2026-12-19,2027-01-14,87.95,89.95,64.91,66.14,Tier step adjustment within card,Cobalt Staffing Solutions Account Desk
+RCR-208,VND-1008,DeltaTech Contractors,2026-12-23,2027-01-10,108.69,80.59,82.59,94.59,Manual entry correction request,DeltaTech Contractors Account Desk
+RCR-209,VND-1009,Evergreen Resource Co,2026-12-19,2026-12-05,81.19,110.00,60.05,81.48,Backdated emergency rate increase,Evergreen Resource Co Account Desk
+RCR-210,VND-1010,Apex Talent Partners,2026-12-21,2026-12-30,113.04,114.54,88.04,86.77,Standard CPI adjustment,Apex Talent Partners Account Desk
+RCR-211,VND-1011,Beacon Workforce Group,2026-12-18,2027-01-11,84.34,88.00,61.56,58.09,Contract renewal repricing,Beacon Workforce Group Account Desk
+RCR-212,VND-1012,Cobalt Staffing Solutions,2026-12-23,2027-01-14,114.93,121.50,83.83,89.34,Extended on-call rotation,Cobalt Staffing Solutions Account Desk
+RCR-213,VND-1013,DeltaTech Contractors,2026-12-19,2027-01-04,86.63,88.83,66.59,68.33,Performance milestone review,DeltaTech Contractors Account Desk
+RCR-214,VND-1014,Evergreen Resource Co,2026-12-21,2026-12-10,106.55,110.55,81.27,83.12,Retroactive promotion effective last month,Evergreen Resource Co Account Desk
+RCR-215,VND-1015,Apex Talent Partners,2026-12-18,2027-01-08,79.91,104.50,59.81,78.57,Urgent backfill parity adjustment,Apex Talent Partners Account Desk
+RCR-216,VND-1016,Beacon Workforce Group,2026-12-19,2027-01-08,110.14,111.94,82.56,83.54,Cost-of-living index alignment,Beacon Workforce Group Account Desk
+RCR-217,VND-1017,Cobalt Staffing Solutions,2026-12-18,2027-01-01,84.17,90.17,64.35,58.74,FX pass-through adjustment,Cobalt Staffing Solutions Account Desk
+RCR-218,VND-1018,DeltaTech Contractors,2026-12-18,2027-01-07,116.02,116.02,87.56,89.25,Title alignment (rate unchanged),DeltaTech Contractors Account Desk
