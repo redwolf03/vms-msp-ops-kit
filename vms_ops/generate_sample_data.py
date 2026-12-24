@@ -8,11 +8,11 @@ from datetime import date, timedelta
 from pathlib import Path
 
 SUPPLIERS = [
-    ("Apex Talent Partners", 38.0),
-    ("Beacon Workforce Group", 40.0),
-    ("Cobalt Staffing Solutions", 42.0),
-    ("DeltaTech Contractors", 36.0),
-    ("Evergreen Resource Co", 39.0),
+    ("Supplier A", 38.0),
+    ("Supplier B", 40.0),
+    ("Supplier C", 42.0),
+    ("Supplier D", 36.0),
+    ("Supplier E", 39.0),
 ]
 
 ROLES = [
@@ -33,23 +33,12 @@ DEPARTMENTS = [
 ]
 
 MANAGERS = [
-    ("Jordan Hayes", "jordan.hayes@example.org"),
-    ("Maya Patel", "maya.patel@example.org"),
-    ("Daniel Kim", "daniel.kim@example.org"),
-    ("Sofia Alvarez", "sofia.alvarez@example.org"),
-    ("Liam O'Connor", "liam.oconnor@example.org"),
-    ("Priya Nair", "priya.nair@example.org"),
-]
-
-FIRST_NAMES = [
-    "Alex", "Taylor", "Morgan", "Casey", "Riley", "Avery", "Quinn", "Parker",
-    "Cameron", "Drew", "Skyler", "Rowan", "Blake", "Reese", "Hayden", "Emery",
-    "Kai", "Jamie", "Dakota", "Kendall", "Charlie", "Sage", "Arden", "Elliot",
-]
-LAST_NAMES = [
-    "Brooks", "Chen", "Davis", "Ellis", "Foster", "Garcia", "Howard", "Iyer",
-    "Jenkins", "Kaur", "Lopez", "Miller", "Nguyen", "Ortiz", "Patel", "Reed",
-    "Santos", "Turner", "Vargas", "Walker", "Young", "Zhang",
+    ("Manager 01", "manager01@example.org"),
+    ("Manager 02", "manager02@example.org"),
+    ("Manager 03", "manager03@example.org"),
+    ("Manager 04", "manager04@example.org"),
+    ("Manager 05", "manager05@example.org"),
+    ("Manager 06", "manager06@example.org"),
 ]
 
 
@@ -102,13 +91,8 @@ def generate_datasets(data_dir: Path, as_of: date = date(2026, 12, 24), seed: in
     assert len(expiry_offsets) == 45
 
     assignments: list[dict] = []
-    used_names: set[str] = set()
     for idx, offset in enumerate(expiry_offsets, start=1):
-        while True:
-            worker_name = f"{rng.choice(FIRST_NAMES)} {rng.choice(LAST_NAMES)}"
-            if worker_name not in used_names:
-                used_names.add(worker_name)
-                break
+        worker_name = f"Worker {idx:02d}"
 
         supplier, max_markup = SUPPLIERS[idx % len(SUPPLIERS)]
         role_title, tier, _ = ROLES[(idx * 3) % len(ROLES)]

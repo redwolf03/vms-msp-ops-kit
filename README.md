@@ -54,12 +54,12 @@ Then open **`output/msp_executive_report.html`** in any browser to view the inte
 VMS / MSP Ops Automation Summary  (as of 2026-12-24)
 ================================================================
 Active contractors        : 45
-Weekly / Annualized spend : $168,796.15 / $8,439,807.50
+Weekly / Annualized spend : $168,953.10 / $8,447,655.00
 Expiry buckets            : CRITICAL=5  URGENT=6  UPCOMING=8  PLANNING=9  HEALTHY=17
 Tenure guardrails         : HARD_CAP_24M=6  APPROACHING_18M=7
 PO burn / Ext. fatigue    : PO_RISK=7  FATIGUE(3+)=13
-Rate changes (18)         : AUTO_APPROVE=8  ESCALATE=9  REJECT=1
-Net annualized RC impact  : $+182,457.50
+Rate changes (18)         : AUTO_APPROVE=7  ESCALATE=10  REJECT=1
+Net annualized RC impact  : $+181,087.50
 ----------------------------------------------------------------
 Wrote: output\extension_action_queue.csv
 Wrote: output\manager_nudges.json

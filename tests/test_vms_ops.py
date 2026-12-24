@@ -30,14 +30,14 @@ def _make_assignment(
 ) -> Assignment:
     return Assignment(
         assignment_id=assignment_id,
-        worker_name="Alex Test",
+        worker_name="Worker 01",
         role_title="Senior Python Engineer",
         tier="L3",
-        supplier="Apex Talent Partners",
+        supplier="Supplier A",
         department="Platform Engineering",
         cost_center="CC-4100",
-        hiring_manager="Jordan Hayes",
-        manager_email="jordan.hayes@example.org",
+        hiring_manager="Manager 01",
+        manager_email="manager01@example.org",
         start_date=as_of - timedelta(days=start_days_ago),
         end_date=as_of + timedelta(days=end_days),
         extensions_completed=extensions_completed,
@@ -96,8 +96,8 @@ class TestRateChangeAuditor(unittest.TestCase):
     def setUp(self) -> None:
         self.assignment = _make_assignment(bill_rate=100.0, pay_rate=75.0, po_remaining=40000.0)
         self.cards = {
-            ("apex talent partners", "senior python engineer", "l3"): RateCard(
-                supplier="Apex Talent Partners",
+            ("supplier a", "senior python engineer", "l3"): RateCard(
+                supplier="Supplier A",
                 role_title="Senior Python Engineer",
                 tier="L3",
                 max_bill_rate=110.0,
@@ -109,7 +109,7 @@ class TestRateChangeAuditor(unittest.TestCase):
         defaults = dict(
             request_id="RCR-1",
             assignment_id="VND-1",
-            supplier="Apex Talent Partners",
+            supplier="Supplier A",
             submitted_date=self.as_of - timedelta(days=2),
             effective_date=self.as_of + timedelta(days=10),
             current_bill_rate=100.0,
@@ -117,7 +117,7 @@ class TestRateChangeAuditor(unittest.TestCase):
             current_pay_rate=75.0,
             proposed_pay_rate=78.0,
             reason="Standard review",
-            submitted_by="Apex Desk",
+            submitted_by="Supplier A Desk",
         )
         defaults.update(overrides)
         return RateChangeRequest(**defaults)
